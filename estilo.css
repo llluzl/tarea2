@@ -1,0 +1,36 @@
+.padre{
+    margin: 10px;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    
+
+}
+.c1{
+    background-color: aqua;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    padding: 10px;
+}
+.c1.card{
+    width: 18rem;
+}
+.c2{
+    background-color: rgb(41, 218, 218);
+    grid-column: 2/3;
+    grid-row: 1/2;
+    padding: 10px;
+}
+.c3{
+    background-color: rgb(255, 0, 179);
+    grid-column: 1/2;
+    grid-row: 2/3;
+    padding: 10px;
+}
+.c4{
+    background-color: rgb(255, 0, 200);
+    grid-column:2/3 ;
+    grid-row: 2/3;
+    padding: 10px;
+}
